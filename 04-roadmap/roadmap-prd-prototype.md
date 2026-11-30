@@ -18,11 +18,11 @@ Value 4-5 = high value; Effort 1-2 = low effort. B1 is split because the full ro
 | B6 | Driver Alert Notifications | 4 | 2 | Quick Win | Adjacent | Now | Push alerts for route changes and compliance flags replace one WhatsApp use, cutting time lost, and nudge drivers toward complete proof. |
 | B1 | One-Click Compliance Checklist (full rollout) | 5 | 5 | Major Project | Core | Next | Takes v1 from 3 pilot accounts to all accounts and the full 14.6-min compliance step, once the guardrail has held. |
 | B2 | Smart Daily Report Auto-Fill | 4 | 4 | Major Project | Adjacent | Next | File Daily Report takes 9.7 min vs 3.0 benchmark and only 18% reach it; Reporting CSAT is 1.1, but it needs B1 data to pre-fill from. |
-| B9 | Compliance Audit Trail Export | 4 | 2 | Quick Win | Core | Next | Cheap one-click PDF of existing proof records; makes one-tap proof auditable and backs the Compliance guardrail. |
+| B10 | In-App Coordinator Training | 4 | 2 | Quick Win | Adjacent | Next | Adoption decides whether one-tap sticks: complexity is a churn reason in 4 of 5 accounts, and guided onboarding keeps new users on the new flow, not paper and WhatsApp. |
 | B4 | Mobile-First Coordinator Dashboard | 4 | 5 | Major Project | Adjacent | Later | Valuable for Coordinators but a full mobile surface is too big for 2 eng and does not touch driver time lost this quarter. |
 | B7 | Contextual AI ETA Display | 3 | 2 | Fill-In | Explore | Later | Only 11% adoption; an unproven bet that does not address delivery confirmation or crashes, so it waits for validation. |
 | B5 | Step Progress Indicator | 2 | 1 | Fill-In | Core | Later | Cheap but does not remove a tap or a workaround; a distraction while the 3-tap flow is being rebuilt. |
-| B10 | In-App Coordinator Training | 2 | 2 | Fill-In | Adjacent | Later | Coordinator-side onboarding; complexity is a churn reason (4 of 5 accounts) but training does not fix the driver workflow. |
+| B9 | Compliance Audit Trail Export | 3 | 2 | Fill-In | Core | Later | One-click PDF of existing proof records is cheap, but it does not reduce driver time lost; it waits until one-tap proof (B1a) is live and generating records. |
 | B3 | Shift Handoff Wizard | 3 | 3 | Time Sinker | Core | Cut | Real 6.8 min/day saving but on the Coordinator side, so it barely moves driver time lost; moderate build for a mid-value gain. |
 | B8 | Fleet Analytics Manager View | 2 | 4 | Time Sinker | Adjacent | Cut | Executive reporting is a different persona and a heavy build with no link to driver time lost. |
 
@@ -39,14 +39,14 @@ Value 4-5 = high value; Effort 1-2 = low effort. B1 is split because the full ro
 
 - **B1 · One-Click Compliance Checklist (full rollout)** (Major Project): Smart pre-fill for every compliance field, coordinator-side review, all accounts; gated on pilot showing time lost down 30%+ with guardrail intact.
 - **B2 · Smart Daily Report Auto-Fill** (Major Project): AI drafts the daily report from the day's delivery and compliance records; user reviews and submits in one click, with edits tracked.
-- **B9 · Compliance Audit Trail Export** (Quick Win): One-click PDF of delivery, proof and compliance events for a date range; reuses data B1a already captures.
+- **B10 · In-App Coordinator Training** (Quick Win): Guided in-app walkthrough for new Coordinators on the one-tap and pre-filled flows from B1a, starting with the 3 pilot accounts.
 
 ### Later
 
 - **B4 · Mobile-First Coordinator Dashboard** (Major Project, Adjacent): Coordinators run dispatch, compliance and handoff in 2 taps on mobile. _Request from: Coordinator workflow data and CSAT heatmap (M2 snapshots); original requester to be confirmed with the CS lead._
 - **B7 · Contextual AI ETA Display** (Fill-In, Explore): Predictive ETA is seen inline and used by more than the current 11% of users. _Request from: Product adoption data (11% predictive-ETA adoption); no customer request logged._
 - **B5 · Step Progress Indicator** (Fill-In, Core): Users always see where they are in the dispatch workflow. _Request from: Backlog item; no specific customer request logged (confirm with CS lead)._
-- **B10 · In-App Coordinator Training** (Fill-In, Adjacent): New Coordinators reach first compliance check without CS hand-holding. _Request from: CS lead, from churn-reason data (complexity cited by 4 of 5 accounts); inferred, confirm._
+- **B9 · Compliance Audit Trail Export** (Fill-In, Core): Compliance leads export an audit-ready PDF of delivery and proof events in one click. _Request from: Regulatory audit need from backlog; no customer request logged (confirm with CS lead)._
 
 ### Cut List
 
